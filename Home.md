@@ -25,6 +25,6 @@ Android Studio, OpenStreetMaps, MapBox, Leaflet, GitHub, MS Word, CorelDRAW
 As the result, we built a mobile application. In our project we met following requirements that were implemented: use of different Views and ViewGroups, use of Intents, customized layout, integration of a map, use of GPS, and design and integration of an own launcher icon with language automatically setting function between Chinese and English.
 
 # Authors contact data
-Jiaqin Ni, mandyni93@gmail.com 
-Kaidi Guo, kaidi.guo@outlook.com
-Taras Dubrava, metro-taras@ukr.net
+* Jiaqin Ni, mandyni93@gmail.com 
+* Kaidi Guo, kaidi.guo@outlook.com
+* Taras Dubrava, metro-taras@ukr.net
